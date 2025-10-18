@@ -1,0 +1,11 @@
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+
+    # Exclude URLs that start with /logement/
+    RewriteCond %{REQUEST_URI} !^/annonce/logement/
+    
+    # Apply rewrite rule to all other requests
+    RewriteCond %{REQUEST_FILENAME} !-f
+    RewriteCond %{REQUEST_FILENAME} !-d
+    RewriteRule ^(.+)$ page-annonce.php?url=$1 [L,QSA]
+</IfModule>

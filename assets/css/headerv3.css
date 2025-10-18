@@ -1,0 +1,312 @@
+body{font-family:Lato;margin:0}
+
+.logo-nm{
+  font-size:18px
+}
+
+.f-c,
+header {
+    display: flex
+}
+
+.f-c {
+    justify-content: center;
+    align-items: center
+}
+
+header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right:0;
+    height: 60px;
+    padding: 0 20px;
+    background-color: #fff;
+    border-bottom: 1px solid #ccc;
+    z-index: 110;
+    align-items:center;
+}
+
+header ul{
+  list-style: none;
+}
+
+.dropdown {
+    position: relative;
+}
+
+.drp-main{
+    height
+}
+
+.dropdown-content {
+    display: none;
+    background:#fff;
+}
+
+.drp-ct-lst {
+    margin: 0;
+    padding: 0;
+}
+
+header nav a:hover, .menu-sub button:hover{
+    color: #0000EE;
+}
+
+a {
+    color: inherit;
+    text-decoration: none
+}
+
+.menu {
+    font-size: 16px
+}
+
+.menu-list{
+  list-style: none;
+}
+
+.logo {
+    gap: 5px;
+    color: #555
+}
+
+.menu-toggle {
+    display: none;
+    cursor: pointer;
+    position: absolute;
+    top: 22px;
+    right: 20px
+}
+
+header button {
+    all: unset;
+    cursor: pointer
+}
+
+/* Main container for the dropdown */
+.country-select {
+    position: relative;
+    width: 70px; /* Adjust the width as needed */
+    font-family: 'Lato', sans-serif;
+    cursor: pointer;
+}
+
+/* Selected country styling */
+.selected-country {
+    display: flex;
+    gap:10px;
+    align-items: center;
+    justify-content:center;
+    padding: 10px;
+    border-radius: 5px;
+    font-size: 16px;
+    transition: background-color 0.3s;
+}
+
+.selected-country:hover {
+    background-color: #f1f1f1;
+}
+
+/* Dropdown content (hidden by default) */
+.dropdown-ctr-content {
+    display: none;
+    background-color: white;
+    position: absolute;
+    top:40px;
+    right:0;
+    width: 200px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    margin-top: 5px;
+    z-index: 200;
+}
+
+.h-ctr-flag{
+    height:20px;
+    width:auto;
+}
+
+/* Each dropdown option styling */
+.dropdown-poption {
+    display: flex;
+    gap:10px;
+    align-items: center;
+    padding: 10px;
+    font-size: 16px;
+    transition: background-color 0.3s;
+}
+
+.dropdown-poption:hover {
+    background-color: #f1f1f1;
+}
+
+.dropdown-poption i {
+    margin-right: 10px;
+}
+
+
+
+
+/* Mobile view: Hide the country name, show only flags */
+@media screen and (max-width: 600px) {
+  .country-select select option {
+    color: transparent; /* Hide text on mobile */
+  }
+  .country-select select:focus option {
+    color: black; /* Show text when dropdown is clicked */
+  }
+}
+
+@media screen and (min-width:1320px) {
+    header {
+        justify-content: space-between
+    }
+
+    .menu {
+        gap: 3vw
+    }
+
+    .menu-sub {
+        gap: 1.5vw
+    }
+
+    
+    .dropdown-content {
+        position: absolute;
+        z-index: 1;
+        padding-top:20px;
+    }
+
+    
+    .dropdown:hover .dropdown-content {
+        display: block;
+    }
+
+    .dropdown-content li {
+        padding: 10px;
+        margin: 0 10px;
+        border-bottom: 1px solid #ccc;
+        display:flex;
+    }
+    
+    .drp-ct-lst {
+        border: 1px solid #ccc;
+        min-width: 250px;
+    }
+
+    .pb-annonce-btn {
+        padding: 8px 10px;
+        background: #00008b;
+        color: #fff;
+        border-radius: 10px;
+    }
+
+    .pb-annonce-btn:hover{
+        background:#0F52BA
+    }
+}
+
+
+
+@media screen and (max-width:1320px) {
+    header{
+        justify-content:space-between;
+    }
+
+    .logo-s,
+    .menu {
+        flex-direction: column
+    }
+
+    .logo {
+        font-size: 16px;
+        font-weight: 700;
+        justify-content: flex-start
+    }
+
+    .menu {
+        display: none;
+        position: absolute;
+        top: 60px;
+        left: 0;
+        right:0;
+        padding: 0 20px;
+        gap: 30px;
+        background-color: #fff;
+        z-index: 198;
+        overflow-y:scroll;
+        height:calc(100vh - 70px);
+    }
+
+    nav {
+        width: 100%;
+    }
+
+    .menu-sub {
+        width: 100%;
+        flex-direction: column;
+        align-items:flex-start;
+        margin: 0;
+        padding: 0;
+    }
+
+    .dropdown {
+        width: 100%;
+        position: relative;
+    }
+
+    .dropdown, .dropdown li, .cn-ctn div{
+        padding: 15px 0;
+    }
+
+    .dropdown li {
+        display:flex;
+    }
+
+    .icn-drp {
+        position: absolute;
+        top:10px;
+        right:0;
+    }
+
+    .dropdown-content {
+        align-items: flex-start;
+        width: 100%;
+        margin-top:10px;
+    }
+
+    .dropdown-content.active{
+        display:block;
+        width: 100%;
+    }
+    
+    .drp-ct-lst {
+        padding-left:20px;
+        font-size:14px;
+    }
+
+    .country-select {
+        margin-right:30px
+    }
+
+    .menu-toggle {
+        display: flex;
+        align-items: center;
+        justify-content: center
+    }
+}
+
+@media (max-width: 767px) {
+    .slc-lbl {
+        display: none;
+    }
+    
+    .country-select {
+        width: 40px;
+    }
+    
+    .selected-country {
+        gap:0;
+    }
+}

@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+Disallow: /admin/
+Disallow: /test/
+Disallow: /compte/index.php
+Disallow: /compte/mot-de-passe-oublie.php
+Disallow: /compte/signaler-un-probleme.php
+
